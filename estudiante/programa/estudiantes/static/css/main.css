@@ -1,0 +1,87 @@
+/* Estilo general del cuerpo */
+body {
+    font-family: "Trebuchet MS", Lucida, Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #000000;
+}
+
+/* Títulos principales */
+h1,
+h2,
+h3 {
+    color: #3c03cb;
+    margin-bottom: 15px;
+}
+
+nav {
+    background-color: #222; /* Fondo oscuro */
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 12px 24px;
+    border-radius: 12px;
+    justify-content: center; /* Centrado */
+}
+
+nav a {
+    padding: 10px 20px;
+    background-color: #3498db; /* Azul */
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Efecto crecer en hover */
+nav a:hover {
+    padding: 12px 28px; /* Crece en tamaño */
+    background-color: #2980b9; /* Azul más oscuro */
+    transform: scale(1.05); /* Ligeramente más grande */
+}
+
+/* Línea divisoria */
+hr {
+    border: none;
+    border-top: 2px solid #ddd;
+    margin: 15px 0;
+}
+
+/* Mensajes tipo alert */
+.alert {
+    padding: 12px;
+    border-radius: 6px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #e6ffed;
+    border: 1px solid #34c759;
+    color: #1b5e20;
+}
+
+.alert-info {
+    background: #e8f4ff;
+    border: 1px solid #1e90ff;
+    color: #0a3d62;
+}
+
+.alert-warning {
+    background: #fff7e6;
+    border: 1px solid #ffb020;
+    color: #7a4f01;
+}
+
+.alert-error {
+    background: #ffecec;
+    border: 1px solid #ff3b30;
+    color: #721c24;
+}
+
+table{
+    background-color: #333;
+    color: #721c24;
+
+}

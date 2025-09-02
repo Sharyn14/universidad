@@ -1,0 +1,37 @@
+{% extends "estudiantes/base.html" %}
+
+{% block title %}Materias{% endblock %}
+
+{% block content %}
+<a style="font-family: Trebuchet MS", Lucida, Arial, sans-serif;
+<h1>Materias</h1>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; color: #fff; background-color: #333; box-shadow: 0 4px 8px rgba(0, 0, 0, 3);">
+    <thead style="background-color: #3498db;">
+        <tr>
+            <th>Nombre</th>
+            <th>Profesor</th>
+            <th>Programa</th>
+            <th># Estudiantes Inscritos</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for mat in materias %}
+        <tr>
+            <td>
+                <a style="color: #fff;" href="{% url 'estudiantes:detalle_materia' mat.pk %}">
+                    {{ mat.nombre }}
+                </a>
+            </td>
+            <td>{{ mat.profesor }}</td>
+            <td>{{ mat.programa.nombre }}</td>
+            <td>{{ mat.estudiantes.count }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="4">No hay materias registradas.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
